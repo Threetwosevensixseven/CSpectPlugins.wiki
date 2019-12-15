@@ -63,7 +63,7 @@ The default value is `2` seconds, which suits most typical debugging sessions. I
 The shortest value you can specify is `1` second.
 
 ## Viewing Log Files
-Many popular log viewers are available with tail-logging capabilities. This means they the ability to automatically display the latest contents of a text file, and keep scrolling so that the latest contents at the bottom are always visible.
+Many popular log viewers are available with tail-logging capabilities. This means they automatically display the latest contents of a text file, and keep scrolling so that the latest contents at the bottom are always visible.
 
 Linux and MacOS have [native](https://www.linux.com/tutorials/14-tail-and-head-commands-linuxunix/) tail-logging capabilities.
 
