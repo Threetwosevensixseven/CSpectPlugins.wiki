@@ -67,4 +67,4 @@ Many popular log viewers are available with [tail-logging](https://en.wikipedia.
 
 Linux and MacOS have [native](https://www.linux.com/tutorials/14-tail-and-head-commands-linuxunix/) tail-logging capabilities.
 
-My personal favourite to use on Windows is [Notepad++](https://notepad-plus-plus.org/), with the [Document Monitor](https://confluence.atlassian.com/jirakb/howto-tail-logs-in-windows-using-notepad++-and-the-document-monitor-plugin-321854547.html) plugin.
+My personal favourite to use on Windows is [Notepad++](https://notepad-plus-plus.org/), with the [Document Monitor](https://confluence.atlassian.com/jirakb/howto-tail-logs-in-windows-using-notepad++-and-the-document-monitor-plugin-321854547.html) plugin. This works well with UARTLogger.
