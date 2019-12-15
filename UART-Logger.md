@@ -25,19 +25,19 @@ The plugin can be configured by editing the `UARTLogger.dll.config` file in your
 ### EnableESPLogging
 Set this to `true` to enable ESP logging, or `false` to disable. When enabled, any ESP traffic will be written to the file specified in [ESPLogFile](#ESPLogFile).
 
-The default value is false, effectively disabling ESP logging.
+The default value is `true`, enabling ESP logging.
 
 ### EnablePiLogging
 Set this to `true` to enable Pi logging, or `false` to disable. When enabled, any Pi traffic will be written to the file specified in [PiLogFile](#PiLogFile).
 
-The default value is false, effectively disabling Pi logging.
+The default value is `true`, enabling Pi logging.
 
 ### TruncateLogsOnStartup
 Set this to `true` to create new log files every time CSpect starts up. This setting is useful if you are repeatedly debugging, as it makes it easier to keep track of the latest traffic.
 
 Set this to `false` to append to the existing log files every time CSpect starts up. This setting is useful if you are debugging an intermittent problem, or trying to capture data over a longer period.
 
-The default value is `false`, so the logs are always appended.
+The default value is `true`, so the logs are always truncated.
 
 ### ESPLogFile
 Set this to be the path/filename of the ESP log file you wish to create. The setting may be blank, a filename, a relative path, or an absolute path.
