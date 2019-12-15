@@ -59,3 +59,5 @@ The plugin only writes to the log file when switching between reads and writes, 
 However, the last reads or writes in a session usually don't do any further switching, so the traffic won't appear in the log. This setting forces the logs to be flushed after a period of inactivity, so that you always see the latest traffic.
 
 The default value is `2` seconds, which suits most typical debugging sessions. If you are logging a particularly sparse UART session, increasing this value may improve log readability.
+
+The shortest value you can specify is `1` second.
