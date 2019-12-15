@@ -61,3 +61,10 @@ However, the last reads or writes in a session usually don't do any further swit
 The default value is `2` seconds, which suits most typical debugging sessions. If you are logging a particularly sparse UART session, increasing this value may improve log readability.
 
 The shortest value you can specify is `1` second.
+
+## Viewing Log Files
+Many popular log viewers are available with tail-logging capabilities. This means they the ability to automatically display the latest contents of a text file, and keep scrolling so that the latest contents at the bottom are always visible.
+
+Linux and MacOS have [native](https://www.linux.com/tutorials/14-tail-and-head-commands-linuxunix/) tail-logging capabilities.
+
+My personal favourite to use on Windows is [Notepad++](https://notepad-plus-plus.org/), with the [Document Monitor](https://confluence.atlassian.com/jirakb/howto-tail-logs-in-windows-using-notepad++-and-the-document-monitor-plugin-321854547.html) plugin.
