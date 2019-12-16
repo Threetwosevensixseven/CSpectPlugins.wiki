@@ -20,7 +20,7 @@ It is not normally neccessary to uninstall the plugin, unless it is adversely af
 To uninstall, exit CSpect and delete the `UARTLogger.dll` file from the CSpect directory.
 
 ## Configuration
-The plugin can be configured by editing the `UARTLogger.dll.config` file in your favourite text editor. You may configure these settings:
+The plugin can be configured by editing the `UARTLogger.dll.config` file in your favourite text editor. Always restart CSpect after changing the configuration. You may configure these settings:
 
 ### EnableESPLogging
 Set this to `true` to enable ESP logging, or `false` to disable. When enabled, any ESP traffic will be written to the file specified in [ESPLogFile](#ESPLogFile).
