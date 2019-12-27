@@ -70,6 +70,6 @@ Linux and MacOS have [native](https://www.linux.com/tutorials/14-tail-and-head-c
 My personal favourite to use on Windows is [Notepad++](https://notepad-plus-plus.org/), with the [Document Monitor](https://confluence.atlassian.com/jirakb/howto-tail-logs-in-windows-using-notepad++-and-the-document-monitor-plugin-321854547.html) plugin. This works well with UARTLogger.
 
 ## External Serial Port Loggers
-The UART Logger plugin is useful, and can capture all traffic transmitted from CSpect. However, it can only capture traffic sent to CSpect after a Z80/BASIC program has read it from CSpect's emulated UART buffer.
+The UART Logger plugin is useful, and can capture all traffic sent _from_ CSpect. However, it can only capture traffic sent _to_ CSpect after a Z80/BASIC program has read it from CSpect's emulated UART buffer.
 
 Usually this is not a problem, but if you wish to get a comprehenensive log of _all_ traffic, an external serial port logger application might be useful. These hook into the OS serial port drivers using special admin privileges, so make sure you use an app that you trust.
