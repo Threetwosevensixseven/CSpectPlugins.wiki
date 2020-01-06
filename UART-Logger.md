@@ -1,4 +1,4 @@
-UARTLogger_is a configurable plugin for the [CSpect](http://www.cspect.org/) emulator. 
+**UARTLogger** is a configurable plugin for the [CSpect](http://www.cspect.org/) emulator. 
 
 The  plugin monitors data traffic transmitted and received between the [Next](https://www.specnext.com/about/) and its [ESP](https://wiki.specnext.dev/ESP8266-01) and [Pi](https://wiki.specnext.dev/Pi:index) UARTs.
 
