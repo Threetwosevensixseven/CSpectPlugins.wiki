@@ -29,4 +29,4 @@ The default value is `COM1`.
 ## Baud Rate
 The routine for the prescaler baud calculations does an integer division: `clock rate / prescaler value`, using truncation instead of rounding. for example, using HDMI timings, the calculation for 115200 baud is `27000000 / 234 = 115384 baud`. 
 
-In practice, this is what is most likely to work, as the ESP-01 itself also does a similar calculation. Issuing the `AT+UART_CUR?` command at startup returns `115384`.
+In practice, this is what is most likely to work, as the ESP-01 itself effectively uses a similar calculation in its divider chain circuit. Issuing the `AT+UART_CUR?` command at startup returns `115384`.
