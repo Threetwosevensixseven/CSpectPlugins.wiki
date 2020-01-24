@@ -27,9 +27,9 @@ Set this to the name of the serial port you are using on your host operating sys
 The default value is `COM1`.
 
 ## Serial Port Exclusive Use
-CSpect can operate in two modes. The default mode internally emulates a cut-down ESP-01 directly, without using a serial port. The passthrough mode uses the `-com` argument on the CSpect command line to specify a PC serial port to pass the UART traffic to, for example `-com="COM1:115200"`.
+CSpect can operate in two modes. The default mode internally emulates a cut-down ESP-01 directly, without using a serial port. The passthrough mode uses the <nobr>`-com`</nobr> argument on the CSpect command line to specify a PC serial port to pass the UART traffic to, for example <nobr>`-com="COM1:115200"`</nobr>.
 
-CSpect passthrough mode and this plugin both require exclusive use of the serial port in order to operate, and CSpect passthrough mode locks the port for exclusive use before the plugin initiates. Therefore you should also use this plugin in default mode, without specifying a `-com` argument on the CSpect command line. Always specify the [PortName](https://github.com/Threetwosevensixseven/CSpectPlugins/wiki/UART-Replacement#portname) in the `UARTReplacement.dll.config` file instead.
+CSpect passthrough mode and this plugin both require exclusive use of the serial port in order to operate, and CSpect passthrough mode locks the port for exclusive use before the plugin initiates. Therefore you should also use this plugin in default mode, without specifying a <nobr>`-com`</nobr> argument on the CSpect command line. Always specify the [PortName](https://github.com/Threetwosevensixseven/CSpectPlugins/wiki/UART-Replacement#portname) in the `UARTReplacement.dll.config` file instead.
 
 ## Baud Rate
 The routine for the prescaler baud calculations does an integer division: `clock rate / prescaler value`, using truncation instead of rounding. For example, using HDMI timings the plugin calculation for 115200 baud is `27000000 / 234 = 115384` baud. 
