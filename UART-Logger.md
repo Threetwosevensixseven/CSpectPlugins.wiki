@@ -7,7 +7,7 @@ You must be running CSpect version 2.12.1, or newer. The latest version of CSpec
 
 The latest tested version of the plugin is always available at the [releases](https://github.com/Threetwosevensixseven/CSpectPlugins/releases/latest) page.
 
-Download the `CSpectPlugins.zip` file, then extract the `UARTLogger.dll` and `UARTLogger.dll.config` files. Exit CSpect, then copy these into your CSpect directory (the one which contains `CSPect.exe`).
+Download the `CSpectPlugins.zip` file, then extract the `UARTLogger.dll` and `UARTLogger.dll.config` files. Exit CSpect, then copy these into your CSpect directory (the one which contains `CSpect.exe`).
 
 CSpect is supplied with some plugins preinstalled. If your CSpect installation already has these two files, skip to the [Configuration](#Configuration) section unless you wish to update to the latest plugin version.
 
