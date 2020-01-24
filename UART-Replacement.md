@@ -36,4 +36,4 @@ AT+UART_CUR=115200,8,1,0,0
 AT+UART_CUR?
 ```
 
-also reports `115384` baud. (Note that `AT+UART_CUR` is only available on more recent ESP firmwares, but even older firmwares operate the divider chain in the same way.)
+also reports `115384` baud. (Note that `AT+UART_CUR?` is only available on more recent ESP firmwares, but older firmwares also operate the divider chain in the same way.)
