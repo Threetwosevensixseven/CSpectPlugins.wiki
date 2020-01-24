@@ -1,1 +1,25 @@
-.
+**UARTReplacement** is a configurable plugin for the [CSpect](http://www.cspect.org/) emulator. 
+
+The  plugin replaces the internal CSpect emulated [ESP](https://wiki.specnext.dev/ESP8266-01). The replacement UART responds to baud rate changes written to the [Next](https://www.specnext.com/about/)'s UART I/O ports, using prescaler calculations taking into account the current video timing.
+
+## Installation
+You must be running CSpect version 2.12.1, or newer. The latest version of CSpect is always available to download [here](http://www.cspect.org/).
+
+The latest tested version of the plugin is always available at the [releases](https://github.com/Threetwosevensixseven/CSpectPlugins/releases/latest) page.
+
+Download the `CSpectPlugins.zip` file, then extract the `UARTReplacement.dll` and `UARTReplacement.dll.config` files. Exit CSpect, then copy these into your CSpect directory (the one which contains `CSpect.exe`).
+
+CSpect is supplied with some plugins preinstalled. If your CSpect installation already has these two files, skip to the [Configuration](#Configuration) section unless you wish to update to the latest plugin version.
+
+Restart CSpect to enable the plugin.
+
+## Uninstallation
+To uninstall, exit CSpect and delete the `UARTReplacement.dll` file from the CSpect directory.
+
+## Configuration
+The plugin can be configured by editing the `UARTReplacement.dll.config` file in your favourite text editor. Always restart CSpect after changing the configuration. You may configure these settings:
+
+### PortName
+Set this to the name of the serial port you are using on your host operating system, for example `COM5` or `/dev/ttyS0`.
+
+The default value is `COM1`.
