@@ -25,3 +25,8 @@ The plugin can be configured by editing the `UARTReplacement.dll.config` file in
 Set this to the name of the serial port you are using on your host operating system, for example `COM5` or `/dev/ttyS0`.
 
 The default value is `COM1`.
+
+## Baud Rate
+The routine for the prescaler baud calculations does an integer division: `clock rate / prescaler value`, using truncation instead of rounding. for example, using HDMI timings, the calculation for 115200 baud is `27000000 / 234 = 115384 baud`. 
+
+In practice, this is what is most likely to work, as it's what the ESP-01 itself also does - it self-reports `115384` when queried with the `AT+UART_CUR?` command.
