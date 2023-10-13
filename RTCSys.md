@@ -3,7 +3,7 @@
 The plugin which works in tandem with a custom `RTC.SYS` driver to provide date/time on the NextZXOS main menu, and to the `M_GETDATE` and `IDE_RTC API` calls.
 
 ## Installation
-You must be running CSpect version 2.19.0, or newer. The latest version of CSpect is always available to download [here](http://www.cspect.org/).
+You must be running CSpect version 2.19.4.4, or newer. The latest version of CSpect is always available to download [here](http://www.cspect.org/).
 
 The latest tested version of the plugin is always available at the [releases](https://github.com/Threetwosevensixseven/CSpectPlugins/releases/latest) page.
 
