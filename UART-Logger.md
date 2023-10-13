@@ -3,7 +3,7 @@
 The  plugin monitors data traffic transmitted and received between the [Next](https://www.specnext.com/about/) and its [ESP](https://wiki.specnext.dev/ESP8266-01) and [Pi](https://wiki.specnext.dev/Pi:index) UARTs.
 
 ## Installation
-You must be running CSpect version 2.19.0, or newer. The latest version of CSpect is always available to download [here](http://www.cspect.org/).
+You must be running CSpect version 2.19.4.4, or newer. The latest version of CSpect is always available to download [here](http://www.cspect.org/).
 
 The latest tested version of the plugin is always available at the [releases](https://github.com/Threetwosevensixseven/CSpectPlugins/releases/latest) page.
 
