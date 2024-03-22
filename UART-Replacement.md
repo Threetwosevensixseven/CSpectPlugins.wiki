@@ -41,12 +41,12 @@ To uninstall, exit CSpect and delete the `UARTReplacement.dll` file from the CSp
 The plugin can be configured by editing the `UARTReplacement.dll.config` file in your favourite text editor. Always restart CSpect after changing the configuration. You may configure these settings:
 
 ### EspPortName
-Set this to the name of the serial port you are using on your host operating system to talk to the ESP, for example `COM5` or `/dev/ttyS0`.
+Set this to the name of the serial port you are using on your host operating system to talk to the ESP, for example `COM3` or `/dev/ttyS0`.
 
 The default value is `COM1`.
 
 ### PiPortName
-Set this to the name of the serial port you are using on your host operating system to talk to the Pi, for example `COM5` or `/dev/ttyS0`.
+Set this to the name of the serial port you are using on your host operating system to talk to the Pi, for example `COM52` or `/dev/ttyS1`.
 
 The default value is `COM2`.
 
