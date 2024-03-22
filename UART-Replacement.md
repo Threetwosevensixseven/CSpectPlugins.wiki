@@ -32,6 +32,8 @@ CSpect is supplied with some plugins preinstalled. If your CSpect installation a
 
 Restart CSpect to enable the plugin.
 
+**If you're using this plugin, _do not_ start CSpect with the `-com` or `-com2` arguments.**
+
 ## Uninstallation
 To uninstall, exit CSpect and delete the `UARTReplacement.dll` file from the CSpect directory.
 
