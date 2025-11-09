@@ -3,7 +3,7 @@
 The  plugin monitors data traffic transmitted and received between the [Next](https://www.specnext.com/about/) and its [ESP](https://wiki.specnext.dev/ESP8266-01) and [Pi](https://wiki.specnext.dev/Pi:index) UARTs.
 
 ## Installation
-You must be running CSpect version 2.19.4.4, or newer. The latest version of CSpect is always available to download [here](http://www.cspect.org/).
+You must be running CSpect version 3.0.15.2, or newer. The latest version of CSpect is always available to download [here](http://www.cspect.org/).
 
 The latest tested version of the plugin is always available at the [releases](https://github.com/Threetwosevensixseven/CSpectPlugins/releases/latest) page.
 
@@ -25,12 +25,12 @@ The plugin can be configured by editing the `UARTLogger.dll.config` file in your
 ### EnableESPLogging
 Set this to `true` to enable ESP logging, or `false` to disable. When enabled, any ESP traffic will be written to the file specified in [ESPLogFile](#ESPLogFile).
 
-The default value is `true`, enabling ESP logging.
+The default value is `false`, disabling ESP logging.
 
 ### EnablePiLogging
 Set this to `true` to enable Pi logging, or `false` to disable. When enabled, any Pi traffic will be written to the file specified in [PiLogFile](#PiLogFile).
 
-The default value is `true`, enabling Pi logging.
+The default value is `false`, disabling Pi logging.
 
 ### TruncateLogsOnStartup
 Set this to `true` to create new log files every time CSpect starts up. This setting is useful if you are repeatedly debugging, as it makes it easier to keep track of the latest traffic.

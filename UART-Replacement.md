@@ -22,7 +22,7 @@ nextregs. This is required for ESP
 and for a proposed NextPi GPIO protocol to control the SUPervisor and applications when the UART is otherwise engaged.
 
 ## Installation
-You must be running CSpect version 2.19.4.4, or newer. The latest version of CSpect is always available to download [here](http://www.cspect.org/).
+You must be running CSpect version 3.0.15.2, or newer. The latest version of CSpect is always available to download [here](http://www.cspect.org/).
 
 The latest tested version of the plugin is always available at the [releases](https://github.com/Threetwosevensixseven/CSpectPlugins/releases/latest) page.
 
@@ -43,17 +43,51 @@ The plugin can be configured by editing the `UARTReplacement.dll.config` file in
 ### EspPortName
 Set this to the name of the serial port you are using on your host operating system to talk to the ESP, for example `COM3` or `/dev/ttyS0`.
 
-The default value is `COM1`.
+The default value is nothing (`<EspPortName></EspPortName>`), which disables the plugin for the ESP UART.
 
 ### PiPortName
 Set this to the name of the serial port you are using on your host operating system to talk to the Pi, for example `COM52` or `/dev/ttyS1`.
 
-The default value is `COM2`.
+The default value is nothing (`<PiPortName></PiPortName>`), which disables the plugin for the Pi UART.
 
 ### PiMapGpio4And5ToDtrAndRtsEnable
 Set this to `True` if you want writes to Pi GPIO pin 4 to drive the serial port DTR line, and writes to Pi GPIO pin 5 to drive the serial port RTS line.
 
 The default value is `False`.
+
+### Baud Rate Substitutions
+The plugin configuration can contain a `BaudRateSubstitutions` block like this:
+
+```xml
+<BaudRateSubstitutions enableForEsp="False" enableForPi="False">
+	<Substitution use="115200" for="115384" />
+	<Substitution use="57600" for="57569" />
+	<Substitution use="38400" for="38406" />
+	<Substitution use="19200" for="19203" />
+	<Substitution use="9600" for="9598" />
+	<Substitution use="230400" for="230769" />
+	<Substitution use="460800" for="457627" />
+	<Substitution use="576000" for="574468" />
+	<Substitution use="921600" for="931034" />
+	<Substitution use="1152000" for="1173913" />
+	<Substitution use="2000000" for="1928571" />
+</BaudRateSubstitutions>
+```
+
+#### enableForEsp
+When this xml attribute is `True`, the following `Substitution` entries will be applied to the ESP UART. When `False`, it will be ignored for the ESP UART.
+
+#### enableForPi
+When this xml attribute is `True`, the following `Substitution` entries will be applied to the Pi UART. When `False`, it will be ignored for the Pi UART.
+
+#### Substitution
+Every `Substitution` element will do a baud rate substitution for those UARTs enabled for substitution.
+
+For example, for the line `<Substitution use="115200" for="115384" />`, any time Next code chooses a baud reate of `115384` (which it can easily do depending on the UART prescaler calculations for the desired baud rate and the current video mode), the plugin will detect that and use a baud rate of `115200` for the PC UART instead.
+
+For some USB serial adaptors, this is beneficial for obtaining error-free UART operation in CSpect, as certain serial chipsets on these devices do not support arbitrary baud rates.
+
+The default values of `enableForEsp` and `enableForPi` are `False`, but you can opt into this behaviour by setting either or both settings to `Frue`.
 
 ## Serial Port Exclusive Use
 CSpect can operate in two modes. The default mode internally emulates a cut-down ESP-01 directly, without using a serial port. The passthrough mode uses the <nobr>`-com`</nobr> argument on the CSpect command line to specify a PC serial port to pass the UART traffic to, for example <nobr><code>-com="COM1:115200"</code></nobr>.
